@@ -54,8 +54,6 @@ opencl-computing-projects/
 ├── vector-operations/
 ├── image-processing/
 ├── gaussian-elimination/
-├── docs/
-│   └── reports/
 └── README.md
 ```
 
